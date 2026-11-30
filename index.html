@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RENZO — Fotografía de Casamientos, XV, Books &amp; Conciertos</title>
+  <meta name="description" content="Portafolio fotográfico de Renzo. Cobertura documental y editorial de casamientos, fiestas de quince, books, retratos y conciertos en vivo." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@300;400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle archival paper / film grain texture -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Top reading progress hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Fixed Minimal Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" aria-label="Renzo Fotografía, volver al inicio">
+        <span class="brand-name">RENZO</span>
+        <span class="brand-sub">Fotografía</span>
+      </a>
+
+      <div class="chapter-indicator" aria-live="polite">
+        <span class="chapter-swatch" id="chapterSwatch" aria-hidden="true"></span>
+        <span class="chapter-index" id="chapterIndex">00</span>
+        <span class="chapter-sep" aria-hidden="true">—</span>
+        <span class="chapter-name" id="chapterName">Manifiesto</span>
+      </div>
+
+      <nav class="site-nav" aria-label="Categorías fotográficas">
+        <a href="#casamientos" class="nav-link" data-section="casamientos">Casamientos</a>
+        <a href="#quince" class="nav-link" data-section="quince">Quince</a>
+        <a href="#books" class="nav-link" data-section="books">Books &amp; Retratos</a>
+        <a href="#conciertos" class="nav-link" data-section="conciertos">Conciertos</a>
+        <a href="#estudio" class="nav-link" data-section="estudio">Contacto</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Navegación móvil">
+      <a href="#inicio" class="mobile-link"><span>00</span> Manifiesto</a>
+      <a href="#casamientos" class="mobile-link"><span>01</span> Casamientos</a>
+      <a href="#quince" class="mobile-link"><span>02</span> Quince (XV)</a>
+      <a href="#books" class="mobile-link"><span>03</span> Books &amp; Retratos</a>
+      <a href="#conciertos" class="mobile-link"><span>04</span> Conciertos</a>
+      <a href="#estudio" class="mobile-link"><span>05</span> Estudio &amp; Reservas</a>
+    </nav>
+    <div class="mobile-drawer-meta">
+      <p>Buenos Aires, Argentina</p>
+      <p>hola@renzofotografia.com</p>
+    </div>
+  </div>
+
+  <!-- Vertical Chromatic Chapter Rail (Desktop) -->
+  <aside class="chapter-rail" aria-label="Navegación por capítulos">
+    <a href="#inicio" class="rail-dot is-active" data-section="inicio" aria-label="Inicio — Manifiesto">
+      <span class="rail-tooltip">00 Manifiesto</span>
+    </a>
+    <a href="#casamientos" class="rail-dot" data-section="casamientos" aria-label="01 Casamientos">
+      <span class="rail-tooltip">01 Casamientos</span>
+    </a>
+    <a href="#quince" class="rail-dot" data-section="quince" aria-label="02 Quince">
+      <span class="rail-tooltip">02 Quince</span>
+    </a>
+    <a href="#books" class="rail-dot" data-section="books" aria-label="03 Books & Retratos">
+      <span class="rail-tooltip">03 Books &amp; Retratos</span>
+    </a>
+    <a href="#conciertos" class="rail-dot" data-section="conciertos" aria-label="04 Conciertos">
+      <span class="rail-tooltip">04 Conciertos</span>
+    </a>
+    <a href="#estudio" class="rail-dot" data-section="estudio" aria-label="05 Contacto">
+      <span class="rail-tooltip">05 Contacto</span>
+    </a>
+  </aside>
+
+  <main>
+    <!-- =====================================================
+         00. HERO / MANIFIESTO (Darkroom Obsidian)
+         ===================================================== -->
+    <section id="inicio" class="section hero-section" data-theme="inicio" data-index="00" data-label="Manifiesto">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero.jpg"
+          alt="Estudio de luz natural y sombra diagonal en una galería de piedra travertino"
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow reveal">
+          <span>CASAMIENTOS · XV · BOOKS · CONCIERTOS</span>
+          <span class="dot-sep">·</span>
+          <span>ARCHIVO 2023–2026</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Capturar lo irrepetible<br />
+          <em>sin perder la verdad.</em>
+        </h1>
+
+        <p class="hero-lead reveal">
+          Fotografía documental y editorial para historias reales: desde la intimidad
+          de un casamiento y la frescura de un book de quince, hasta la energía cruda
+          de un escenario en vivo.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#casamientos" class="btn-editorial">
+            <span>Explorar las series</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 2.5V13.5M8 13.5L3.5 9M8 13.5L12.5 9" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <span class="hero-hint">Cada categoría transforma la atmósfera al desplazarte</span>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar container">
+        <span>RENZO — FOTOGRAFÍA DOCUMENTAL &amp; EDITORIAL</span>
+        <span>AGENDA ABIERTA 2026 / 2027</span>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         01. CASAMIENTOS (Warm Linen Ivory)
+         ===================================================== -->
+    <section id="casamientos" class="section chapter-section" data-theme="casamientos" data-index="01" data-label="Casamientos">
+      <div class="container">
+        <header class="chapter-header reveal">
+          <div class="chapter-meta-row">
+            <span class="mono-tag">CAPÍTULO 01 / 04</span>
+            <span class="mono-tag">DOCUMENTAL DE BODAS · CIVIL &amp; FIESTA</span>
+          </div>
+          <div class="chapter-title-grid">
+            <h2 class="chapter-title">Casamientos <em>&amp; Historias</em></h2>
+            <p class="chapter-statement">
+              Mirada honesta, narrativa cinematográfica y cero poses forzadas.
+              Acompaño el día completo para guardar los gestos que pasan en un segundo
+              y vuelven a emocionar años después.
+            </p>
+          </div>
+        </header>
+
+        <div class="gallery-grid">
+          <figure
+            class="photo-card span-7 reveal"
+            data-lightbox
+            data-title="El abrazo después del sí"
+            data-category="01 — Casamientos"
+            data-location="Estancia Villa María · 2025"
+            data-exif="Sony A7 IV · 35mm f/1.4 GM · 1/640s · ISO 200"
+          >
+            <div class="photo-frame ratio-4-5">
+              <img src="assets/images/casamiento-1.jpg" alt="Fotografía editorial en blanco y negro de novios abrazados en un momento íntimo" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">I.01</span>
+                <span class="caption-title">El abrazo después del sí</span>
+              </div>
+              <span class="caption-exif">35mm · f/1.4 · Blanco y negro</span>
+            </figcaption>
+          </figure>
+
+          <div class="span-5 column-stack offset-down">
+            <aside class="curator-note reveal">
+              <span class="mono-tag">ENFOQUE EN BODAS</span>
+              <p>
+                Preparativos, ceremonia, civil y fiesta cubiertos con discreción total:
+                estoy cerca cuando importa, invisible cuando la escena pertenece solo a ustedes.
+              </p>
+            </aside>
+
+            <figure
+              class="photo-card reveal"
+              data-lightbox
+              data-title="Camino a la ceremonia"
+              data-category="01 — Casamientos"
+              data-location="San Isidro, Buenos Aires · 2025"
+              data-exif="Sony A7 IV · 50mm f/1.4 · 1/1000s · ISO 100"
+            >
+              <div class="photo-frame ratio-4-5">
+                <img src="assets/images/casamiento-2.jpg" alt="Retrato documental de pareja de novios en composición monocromática atemporal" loading="lazy" />
+                <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+              </div>
+              <figcaption class="photo-caption">
+                <div class="caption-main">
+                  <span class="caption-num">I.02</span>
+                  <span class="caption-title">Camino a la ceremonia</span>
+                </div>
+                <span class="caption-exif">50mm · f/1.4 · Documental</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <figure
+            class="photo-card span-12 wide-inset reveal"
+            data-lightbox
+            data-title="Viento al atardecer"
+            data-category="01 — Casamientos"
+            data-location="Pilar, Buenos Aires · 2026"
+            data-exif="Sony A7 IV · 35mm f/1.4 · 1/1250s · ISO 160"
+          >
+            <div class="photo-frame ratio-3-2">
+              <img src="assets/images/casamiento-3.jpg" alt="Fotografía panorámica editorial de novios caminando en exterior al atardecer" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">I.03</span>
+                <span class="caption-title">Viento al atardecer</span>
+              </div>
+              <span class="caption-exif">35mm · Luz natural · Exterior</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         02. QUINCE / XV AÑOS (Smoked Pearl Rose)
+         ===================================================== -->
+    <section id="quince" class="section chapter-section" data-theme="quince" data-index="02" data-label="Quince">
+      <div class="container">
+        <header class="chapter-header reveal">
+          <div class="chapter-meta-row">
+            <span class="mono-tag">CAPÍTULO 02 / 04</span>
+            <span class="mono-tag">PRE-XV · BOOKS EDITORIALES &amp; FIESTA</span>
+          </div>
+          <div class="chapter-title-grid">
+            <h2 class="chapter-title">Quince <em>Editorial</em></h2>
+            <p class="chapter-statement">
+              Una mirada contemporánea para los XV: estética de revista, dirección
+              relajada y naturalidad para que cada book refleje personalidad real,
+              lejos de los clichés rígidos.
+            </p>
+          </div>
+        </header>
+
+        <div class="gallery-grid">
+          <figure
+            class="photo-card span-12 reveal"
+            data-lightbox
+            data-title="Sesión Pre-XV en luz dorada"
+            data-category="02 — Quince"
+            data-location="Palermo, Buenos Aires · 2025"
+            data-exif="Sony A7 IV · 85mm f/1.8 · 1/800s · ISO 100"
+          >
+            <div class="photo-frame ratio-16-10">
+              <img src="assets/images/quince-3.jpg" alt="Sesión fotográfica editorial de joven con vestido de noche en estética contemporánea" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">II.01</span>
+                <span class="caption-title">Sesión Pre-XV en luz dorada</span>
+              </div>
+              <span class="caption-exif">85mm · f/1.8 · Editorial XV</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="photo-card span-6 reveal"
+            data-lightbox
+            data-title="Vestido y movimiento"
+            data-category="02 — Quince"
+            data-location="Recoleta, Buenos Aires · 2025"
+            data-exif="Sony A7 IV · 50mm f/1.4 · 1/500s · ISO 200"
+          >
+            <div class="photo-frame ratio-4-5">
+              <img src="assets/images/quince-1.jpg" alt="Retrato vertical editorial de joven con vestido elegante en pose natural y luminosa" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">II.02</span>
+                <span class="caption-title">Vestido y movimiento</span>
+              </div>
+              <span class="caption-exif">50mm · f/1.4 · Exterior</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="photo-card span-6 reveal"
+            data-lightbox
+            data-title="Primer plano de estudio"
+            data-category="02 — Quince"
+            data-location="Estudio Buenos Aires · 2026"
+            data-exif="Sony A7 IV · 85mm f/1.4 · 1/250s · ISO 100"
+          >
+            <div class="photo-frame ratio-4-5">
+              <img src="assets/images/quince-2.jpg" alt="Primer plano editorial con luz suave destacando expresión natural y elegancia" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">II.03</span>
+                <span class="caption-title">Primer plano de estudio</span>
+              </div>
+              <span class="caption-exif">85mm · f/2.0 · Luz difusa</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         03. BOOKS & RETRATOS (Warm Studio Stone)
+         ===================================================== -->
+    <section id="books" class="section chapter-section" data-theme="books" data-index="03" data-label="Books &amp; Retratos">
+      <div class="container">
+        <header class="chapter-header reveal">
+          <div class="chapter-meta-row">
+            <span class="mono-tag">CAPÍTULO 03 / 04</span>
+            <span class="mono-tag">RETRATO PERSONAL · ACTORES · MARCAS</span>
+          </div>
+          <div class="chapter-title-grid">
+            <h2 class="chapter-title">Books <em>&amp; Retratos</em></h2>
+            <p class="chapter-statement">
+              Sesiones en estudio o locación pensadas para artistas, músicos, modelos y
+              proyectos personales. Luz cuidada, dirección de clima y retratos con carácter.
+            </p>
+          </div>
+        </header>
+
+        <div class="gallery-grid">
+          <figure
+            class="photo-card span-5 reveal"
+            data-lightbox
+            data-title="Clara junto al ventanal"
+            data-category="03 — Books & Retratos"
+            data-location="San Telmo, Buenos Aires · 2025"
+            data-exif="Leica M11 · Summilux 50mm f/1.4 · 1/250s · ISO 200"
+          >
+            <div class="photo-frame ratio-4-5">
+              <img src="assets/images/retrato-1.jpg" alt="Retrato editorial en luz natural de mujer con camisa de lino junto a un ventanal" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">III.01</span>
+                <span class="caption-title">Clara junto al ventanal</span>
+              </div>
+              <span class="caption-exif">50mm · f/1.4 · Luz natural</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="photo-card span-7 align-center reveal"
+            data-lightbox
+            data-title="Entreacto en madera"
+            data-category="03 — Books & Retratos"
+            data-location="Palermo, Buenos Aires · 2026"
+            data-exif="Leica M11 · 35mm f/2 · 1/500s · ISO 160"
+          >
+            <div class="photo-frame ratio-3-2">
+              <img src="assets/images/retrato-3.jpg" alt="Retrato ambiental de bailarina descansando en un estudio minimalista de madera bañada por sol de tarde" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">III.02</span>
+                <span class="caption-title">Entreacto en madera</span>
+              </div>
+              <span class="caption-exif">35mm · f/2.0 · Book artístico</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="photo-card span-7 offset-col-2 wide-inset reveal"
+            data-lightbox
+            data-title="Retrato de oficio"
+            data-category="03 — Books & Retratos"
+            data-location="Chacarita, Buenos Aires · 2024"
+            data-exif="Hasselblad 500C/M · Planar 80mm f/2.8 · Kodak Portra 400"
+          >
+            <div class="photo-frame ratio-4-5">
+              <img src="assets/images/retrato-2.jpg" alt="Retrato cercano de un escultor con sus manos marcadas por el oficio en luz lateral" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">III.03</span>
+                <span class="caption-title">Retrato de oficio</span>
+              </div>
+              <span class="caption-exif">80mm · Portra 400 · Estudio</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         04. CONCIERTOS (Stage Black / Deep Indigo & Copper)
+         ===================================================== -->
+    <section id="conciertos" class="section chapter-section" data-theme="conciertos" data-index="04" data-label="Conciertos">
+      <div class="container">
+        <header class="chapter-header reveal">
+          <div class="chapter-meta-row">
+            <span class="mono-tag">CAPÍTULO 04 / 04</span>
+            <span class="mono-tag">MÚSICA EN VIVO · BACKSTAGE &amp; GIRAS</span>
+          </div>
+          <div class="chapter-title-grid">
+            <h2 class="chapter-title">Conciertos <em>&amp; Escenario</em></h2>
+            <p class="chapter-statement">
+              Contraluz, humo, distorsión y el pulso exacto del vivo. Cobertura de
+              recitales, festivales, prensa musical y registro íntimo de camarín.
+            </p>
+          </div>
+        </header>
+
+        <div class="gallery-grid">
+          <figure
+            class="photo-card span-12 reveal"
+            data-lightbox
+            data-title="Luces sobre la multitud"
+            data-category="04 — Conciertos"
+            data-location="Estadio Obras, Buenos Aires · 2025"
+            data-exif="Sony A7 IV · 24-70mm f/2.8 GM · 1/320s · ISO 3200"
+          >
+            <div class="photo-frame ratio-16-9">
+              <img src="assets/images/concierto-3.jpg" alt="Escenario de concierto en vivo con haz de luces dramáticas sobre el público en oscuridad" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">IV.01</span>
+                <span class="caption-title">Luces sobre la multitud</span>
+              </div>
+              <span class="caption-exif">24mm · f/2.8 · ISO 3200</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="photo-card span-5 reveal"
+            data-lightbox
+            data-title="Solo en contraluz"
+            data-category="04 — Conciertos"
+            data-location="Niceto Club, Buenos Aires · 2025"
+            data-exif="Sony A7 IV · 85mm f/1.8 · 1/500s · ISO 4000"
+          >
+            <div class="photo-frame ratio-4-5">
+              <img src="assets/images/concierto-1.jpg" alt="Músico en vivo sobre el escenario iluminado por reflectores dramáticos y atmósfera de humo" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">IV.02</span>
+                <span class="caption-title">Solo en contraluz</span>
+              </div>
+              <span class="caption-exif">85mm · f/1.8 · ISO 4000</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="photo-card span-7 align-end reveal"
+            data-lightbox
+            data-title="Último acorde"
+            data-category="04 — Conciertos"
+            data-location="Teatro Vorterix · 2026"
+            data-exif="Sony A7 IV · 35mm f/1.4 · 1/250s · ISO 2500"
+          >
+            <div class="photo-frame ratio-3-2">
+              <img src="assets/images/concierto-2.jpg" alt="Artista en escena con iluminación cálida y silueta frente al público en concierto nocturno" loading="lazy" />
+              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            </div>
+            <figcaption class="photo-caption">
+              <div class="caption-main">
+                <span class="caption-num">IV.03</span>
+                <span class="caption-title">Último acorde</span>
+              </div>
+              <span class="caption-exif">35mm · f/1.4 · En vivo</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         05. ESTUDIO & RESERVAS (Archival Bone)
+         ===================================================== -->
+    <section id="estudio" class="section studio-section" data-theme="estudio" data-index="05" data-label="Contacto">
+      <div class="container">
+        <div class="studio-grid">
+          <div class="studio-bio reveal">
+            <span class="mono-tag">CAPÍTULO 05 · ESTUDIO &amp; RESERVAS</span>
+            <h2 class="studio-title">
+              Cada historia merece su propia <em>luz y tiempo.</em>
+            </h2>
+            <p class="studio-text">
+              Soy Renzo, fotógrafo radicado en Buenos Aires. Trabajo con un enfoque
+              documental y editorial en casamientos, fiestas de quince, books personales
+              y shows en vivo, buscando siempre imágenes genuinas que resistan el paso de las modas.
+            </p>
+            <p class="studio-text">
+              Cada cobertura incluye entrega en galería privada online en alta resolución,
+              curaduría de color personalizada y opción de fotolibros impresos en papel de archivo.
+            </p>
+
+            <div class="cv-block">
+              <h3 class="mono-tag">SERVICIOS PRINCIPALES</h3>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-year">01</span>
+                  <span class="cv-detail"><em>Casamientos</em> — Cobertura completa, civil, pre-boda y fotolibro</span>
+                </li>
+                <li>
+                  <span class="cv-year">02</span>
+                  <span class="cv-detail"><em>Quince (XV)</em> — Book editorial en exterior o estudio + noche de fiesta</span>
+                </li>
+                <li>
+                  <span class="cv-year">03</span>
+                  <span class="cv-detail"><em>Books &amp; Retratos</em> — Sesiones individuales, artísticas y prensa</span>
+                </li>
+                <li>
+                  <span class="cv-year">04</span>
+                  <span class="cv-detail"><em>Conciertos</em> — Recitales, festivales, backstage y tapas de disco</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="direct-contact">
+              <div>
+                <span class="mono-tag">CORREO DIRECTO</span>
+                <a href="mailto:hola@renzofotografia.com" class="contact-link">hola@renzofotografia.com</a>
+              </div>
+              <div>
+                <span class="mono-tag">REDES</span>
+                <div class="social-links">
+                  <a href="#estudio" class="contact-link">Instagram</a>
+                  <a href="#estudio" class="contact-link">WhatsApp</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-form-wrap reveal">
+            <form class="editorial-form" id="contactForm" novalidate>
+              <div class="form-head">
+                <span class="mono-tag">CONSULTAR DISPONIBILIDAD</span>
+                <p>Contame qué evento o sesión estás planeando y la fecha tentativa para enviarte propuesta.</p>
+              </div>
+
+              <div class="field">
+                <label for="name">Nombre</label>
+                <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+              </div>
+
+              <div class="field">
+                <label for="email">Correo electrónico o WhatsApp</label>
+                <input type="text" id="email" name="email" placeholder="nombre@mail.com / +54 9 11..." required />
+              </div>
+
+              <div class="field">
+                <label for="category">Tipo de cobertura o sesión</label>
+                <select id="category" name="category">
+                  <option value="casamiento">Casamiento / Civil</option>
+                  <option value="quince">Fiesta de XV / Book Pre-XV</option>
+                  <option value="book">Book / Retrato personal o artístico</option>
+                  <option value="concierto">Concierto / Banda / Cobertura en vivo</option>
+                  <option value="otro">Otro proyecto</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="eventDate">Fecha tentativa y lugar (opcional)</label>
+                <input type="text" id="eventDate" name="eventDate" placeholder="Ej. Noviembre 2026 — Zona Norte / CABA" />
+              </div>
+
+              <div class="field">
+                <label for="message">Contame un poco más</label>
+                <textarea id="message" name="message" rows="3" placeholder="Ideas, horarios estimados o cualquier detalle que quieras compartir..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit">
+                <span>Consultar fecha</span>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 8H13.5M13.5 8L9 3.5M13.5 8L9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span>© 2026 RENZO FOTOGRAFÍA — TODOS LOS DERECHOS RESERVADOS</span>
+          <a href="#inicio" class="back-top">Volver arriba ↑</a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       DARKROOM LIGHTBOX VIEWER
+       ===================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visor de fotografía">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta-top">
+        <span class="mono-tag" id="lbCategory">01 — CASAMIENTOS</span>
+        <span class="mono-tag" id="lbCounter">01 / 12</span>
+      </div>
+      <button class="lb-close" id="lbClose" type="button" aria-label="Cerrar visor (Esc)">
+        <span>Cerrar</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 3L13 13M13 3L3 13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-stage">
+      <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Fotografía anterior">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lbImage" src="" alt="" />
+      </figure>
+
+      <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Fotografía siguiente">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M7.5 4.5L13 10L7.5 15.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-bottombar">
+      <div class="lb-caption-group">
+        <h3 class="lb-title" id="lbTitle"></h3>
+        <span class="lb-location" id="lbLocation"></span>
+      </div>
+      <span class="mono-tag lb-exif" id="lbExif"></span>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
