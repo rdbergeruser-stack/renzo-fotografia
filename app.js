@@ -85,6 +85,8 @@
   const chapterNameEl = document.getElementById('chapterName');
   const navLinks = Array.from(document.querySelectorAll('.nav-link[data-section]'));
   const railDots = Array.from(document.querySelectorAll('.rail-dot[data-section]'));
+  const stripChips = Array.from(document.querySelectorAll('.strip-chip[data-section]'));
+  const mobileCategoryStrip = document.getElementById('mobileCategoryStrip');
 
   const lerp = (a, b, t) => a + (b - a) * t;
   const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
@@ -126,6 +128,7 @@
 
   let sectionMetrics = [];
   let activeSectionId = '';
+  let lastThemeSignature = '';
 
   function measureSections() {
     sectionMetrics = sections.map((el) => {
@@ -157,6 +160,19 @@
 
     railDots.forEach((dot) => {
       dot.classList.toggle('is-active', dot.dataset.section === metric.id);
+    });
+
+    stripChips.forEach((chip) => {
+      const isActive = chip.dataset.section === metric.id;
+      chip.classList.toggle('is-active', isActive);
+      if (isActive && mobileCategoryStrip && mobileCategoryStrip.offsetParent !== null) {
+        const targetLeft =
+          chip.offsetLeft - mobileCategoryStrip.clientWidth / 2 + chip.clientWidth / 2;
+        mobileCategoryStrip.scrollTo({
+          left: Math.max(0, targetLeft),
+          behavior: 'smooth',
+        });
+      }
     });
   }
 
@@ -194,8 +210,12 @@
     updateActiveIndicators(current);
 
     if (!next) {
-      const t = THEMES[current.themeKey];
-      applyInterpolatedTheme(t, t, 0);
+      const sig = `${current.themeKey}:0`;
+      if (sig !== lastThemeSignature) {
+        lastThemeSignature = sig;
+        const t = THEMES[current.themeKey];
+        applyInterpolatedTheme(t, t, 0);
+      }
       return;
     }
 
@@ -205,7 +225,11 @@
     const transitionEnd = boundary + vh * 0.16;
 
     const blend = smoothstep(transitionStart, transitionEnd, focalY);
-    applyInterpolatedTheme(THEMES[current.themeKey], THEMES[next.themeKey], blend);
+    const sig = `${current.themeKey}:${next.themeKey}:${blend.toFixed(3)}`;
+    if (sig !== lastThemeSignature) {
+      lastThemeSignature = sig;
+      applyInterpolatedTheme(THEMES[current.themeKey], THEMES[next.themeKey], blend);
+    }
   }
 
   function requestTick() {
