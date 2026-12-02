@@ -4,104 +4,71 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RENZO — Fotografía de Casamientos, XV, Books &amp; Conciertos</title>
-  <meta name="description" content="Portafolio fotográfico de Renzo. Cobertura documental y editorial de casamientos, fiestas de quince, books, retratos y conciertos en vivo." />
+  <meta name="description" content="Portafolio fotográfico de Renzo. Cobertura documental y editorial de casamientos, fiestas de quince, books, retratos y conciertos en vivo en Paraná, Entre Ríos." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@300;400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@300;400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
-  <!-- Subtle archival paper / film grain texture -->
-  <div class="film-grain" aria-hidden="true"></div>
-
   <!-- Top reading progress hairline -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Fixed Minimal Editorial Header -->
+  <!-- Fixed Clean Header -->
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
-      <a href="#inicio" class="brand" aria-label="Renzo Fotografía, volver al inicio">
+      <a href="#inicio" class="brand" id="brandHome" aria-label="Renzo Fotografía, volver al inicio">
         <span class="brand-name">RENZO</span>
         <span class="brand-sub">Fotografía</span>
       </a>
 
-      <div class="chapter-indicator" aria-live="polite">
-        <span class="chapter-swatch" id="chapterSwatch" aria-hidden="true"></span>
-        <span class="chapter-index" id="chapterIndex">00</span>
-        <span class="chapter-sep" aria-hidden="true">—</span>
-        <span class="chapter-name" id="chapterName">Manifiesto</span>
-      </div>
-
-      <nav class="site-nav" aria-label="Categorías fotográficas">
-        <a href="#casamientos" class="nav-link" data-section="casamientos">Casamientos</a>
-        <a href="#quince" class="nav-link" data-section="quince">Quince</a>
-        <a href="#books" class="nav-link" data-section="books">Books &amp; Retratos</a>
-        <a href="#conciertos" class="nav-link" data-section="conciertos">Conciertos</a>
-        <a href="#estudio" class="nav-link" data-section="estudio">Contacto</a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#carpetas" class="nav-link" data-nav="carpetas">Carpetas</a>
+        <a href="#sobre-mi" class="nav-link" data-nav="sobre-mi">Sobre mí</a>
+        <a href="#preguntas" class="nav-link" data-nav="preguntas">Preguntas</a>
       </nav>
 
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
-        <span></span>
-        <span></span>
-      </button>
-    </div>
+      <div class="header-actions">
+        <a href="#contacto" class="header-cta" data-nav="contacto">
+          <span>¿Trabajamos juntos?</span>
+        </a>
 
-    <!-- Mobile Quick Category Strip -->
-    <nav class="mobile-category-strip" id="mobileCategoryStrip" aria-label="Saltar a categoría">
-      <a href="#inicio" class="strip-chip is-active" data-section="inicio">Inicio</a>
-      <a href="#casamientos" class="strip-chip" data-section="casamientos">Casamientos</a>
-      <a href="#quince" class="strip-chip" data-section="quince">Quince</a>
-      <a href="#books" class="strip-chip" data-section="books">Books</a>
-      <a href="#conciertos" class="strip-chip" data-section="conciertos">Conciertos</a>
-      <a href="#estudio" class="strip-chip" data-section="estudio">Contacto</a>
-    </nav>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-nav" aria-label="Navegación móvil">
-      <a href="#inicio" class="mobile-link"><span>00</span> Manifiesto</a>
-      <a href="#casamientos" class="mobile-link"><span>01</span> Casamientos</a>
-      <a href="#quince" class="mobile-link"><span>02</span> Quince (XV)</a>
-      <a href="#books" class="mobile-link"><span>03</span> Books &amp; Retratos</a>
-      <a href="#conciertos" class="mobile-link"><span>04</span> Conciertos</a>
-      <a href="#estudio" class="mobile-link"><span>05</span> Estudio &amp; Reservas</a>
+      <a href="#carpetas" class="mobile-link" data-close-drawer><span>00</span> Todas las carpetas</a>
+      <a href="#album/casamientos" class="mobile-link" data-album-link="casamientos" data-close-drawer><span>01</span> Casamientos</a>
+      <a href="#album/quince" class="mobile-link" data-album-link="quince" data-close-drawer><span>02</span> Fiestas de 15</a>
+      <a href="#album/books" class="mobile-link" data-album-link="books" data-close-drawer><span>03</span> Books &amp; Retratos</a>
+      <a href="#album/conciertos" class="mobile-link" data-album-link="conciertos" data-close-drawer><span>04</span> Conciertos</a>
+      <a href="#contacto" class="mobile-link mobile-link-cta" data-close-drawer><span>→</span> ¿Trabajamos juntos?</a>
     </nav>
     <div class="mobile-drawer-meta">
       <p>Paraná, Entre Ríos · Argentina</p>
-      <p>hola@renzofotografia.com</p>
+      <div class="drawer-social">
+        <a href="#contacto" data-close-drawer>Instagram</a>
+        <a href="#contacto" data-close-drawer>WhatsApp</a>
+        <a href="mailto:hola@renzofotografia.com">hola@renzofotografia.com</a>
+      </div>
     </div>
   </div>
 
-  <!-- Vertical Chromatic Chapter Rail (Desktop) -->
-  <aside class="chapter-rail" aria-label="Navegación por capítulos">
-    <a href="#inicio" class="rail-dot is-active" data-section="inicio" aria-label="Inicio — Manifiesto">
-      <span class="rail-tooltip">00 Manifiesto</span>
-    </a>
-    <a href="#casamientos" class="rail-dot" data-section="casamientos" aria-label="01 Casamientos">
-      <span class="rail-tooltip">01 Casamientos</span>
-    </a>
-    <a href="#quince" class="rail-dot" data-section="quince" aria-label="02 Quince">
-      <span class="rail-tooltip">02 Quince</span>
-    </a>
-    <a href="#books" class="rail-dot" data-section="books" aria-label="03 Books & Retratos">
-      <span class="rail-tooltip">03 Books &amp; Retratos</span>
-    </a>
-    <a href="#conciertos" class="rail-dot" data-section="conciertos" aria-label="04 Conciertos">
-      <span class="rail-tooltip">04 Conciertos</span>
-    </a>
-    <a href="#estudio" class="rail-dot" data-section="estudio" aria-label="05 Contacto">
-      <span class="rail-tooltip">05 Contacto</span>
-    </a>
-  </aside>
-
-  <main>
-    <!-- =====================================================
-         00. HERO / MANIFIESTO (Darkroom Obsidian)
-         ===================================================== -->
-    <section id="inicio" class="section hero-section" data-theme="inicio" data-index="00" data-label="Manifiesto">
+  <!-- =====================================================
+       MAIN HOME VIEW (Book Cover + Folders + Bio + Contact)
+       ===================================================== -->
+  <main id="homeView">
+    <!-- 00. COMPACT BOOK COVER HERO -->
+    <section id="inicio" class="section hero-section" data-theme="inicio">
       <div class="hero-media">
         <img
           src="assets/images/hero.jpg"
@@ -114,484 +81,225 @@
 
       <div class="container hero-content">
         <div class="hero-eyebrow reveal">
-          <span>CASAMIENTOS · XV · BOOKS · CONCIERTOS</span>
+          <span>PARANÁ, ENTRE RÍOS</span>
           <span class="dot-sep">·</span>
           <span>ARCHIVO 2023–2026</span>
         </div>
 
         <h1 class="hero-title reveal">
-          Capturar lo irrepetible<br />
-          <em>sin perder la verdad.</em>
+          Capturar lo irrepetible <em>sin perder la verdad.</em>
         </h1>
 
         <p class="hero-lead reveal">
-          Fotografía documental y editorial para historias reales: desde la intimidad
-          de un casamiento y la frescura de un book de quince, hasta la energía cruda
-          de un escenario en vivo.
+          Fotografía documental y editorial para casamientos, fiestas de 15, books personales y conciertos en vivo.
         </p>
 
         <div class="hero-actions reveal">
-          <a href="#casamientos" class="btn-editorial">
-            <span>Explorar las series</span>
+          <a href="#carpetas" class="btn-editorial">
+            <span>Explorar carpetas</span>
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M8 2.5V13.5M8 13.5L3.5 9M8 13.5L12.5 9" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 2.5V13.5M8 13.5L3.5 9M8 13.5L12.5 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
-          <span class="hero-hint">Cada categoría transforma la atmósfera al desplazarte</span>
+          <a href="#contacto" class="btn-ghost">¿Trabajamos juntos?</a>
         </div>
-      </div>
-
-      <div class="hero-bottom-bar container">
-        <span>RENZO — FOTOGRAFÍA DOCUMENTAL &amp; EDITORIAL</span>
-        <span>AGENDA ABIERTA 2026 / 2027</span>
       </div>
     </section>
 
-    <!-- =====================================================
-         01. CASAMIENTOS (Warm Linen Ivory)
-         ===================================================== -->
-    <section id="casamientos" class="section chapter-section" data-theme="casamientos" data-index="01" data-label="Casamientos">
+    <!-- 01. BOOK FOLDERS GRID -->
+    <section id="carpetas" class="section folders-section" data-theme="inicio">
       <div class="container">
-        <header class="chapter-header reveal">
-          <div class="chapter-meta-row">
-            <span class="mono-tag">CAPÍTULO 01 / 04</span>
-            <span class="mono-tag">DOCUMENTAL DE BODAS · CIVIL &amp; FIESTA</span>
+        <header class="section-head reveal">
+          <div>
+            <span class="mono-tag">PORTAFOLIO · 04 CARPETAS</span>
+            <h2 class="section-title">Elegí un álbum para <em>recorrer la serie.</em></h2>
           </div>
-          <div class="chapter-title-grid">
-            <h2 class="chapter-title">Casamientos <em>&amp; Historias</em></h2>
-            <p class="chapter-statement">
-              Mirada honesta, narrativa cinematográfica y cero poses forzadas.
-              Acompaño el día completo para guardar los gestos que pasan en un segundo
-              y vuelven a emocionar años después.
-            </p>
-          </div>
+          <p class="section-subtitle">
+            Cada carpeta reúne una selección curada de trabajos y transforma la atmósfera de color según su género fotográfico.
+          </p>
         </header>
 
-        <div class="gallery-grid">
-          <figure
-            class="photo-card span-7 mobile-pair reveal"
-            data-lightbox
-            data-title="El abrazo después del sí"
-            data-category="01 — Casamientos"
-            data-location="Paraná, Entre Ríos · 2025"
-            data-exif="Sony A7 IV · 35mm f/1.4 GM · 1/640s · ISO 200"
-          >
-            <div class="photo-frame ratio-4-5">
-              <img src="assets/images/casamiento-1.jpg" alt="Fotografía editorial en blanco y negro de novios abrazados en un momento íntimo" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+        <div class="folders-grid" id="foldersGrid">
+          <!-- Folder 01: Casamientos -->
+          <a href="#album/casamientos" class="folder-card reveal" data-open-album="casamientos" data-preview-theme="casamientos">
+            <div class="folder-media">
+              <img src="assets/images/casamiento-1.jpg" alt="Portada de carpeta Casamientos — pareja abrazada en blanco y negro" loading="eager" />
+              <div class="folder-scrim" aria-hidden="true"></div>
             </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">I.01</span>
-                <span class="caption-title">El abrazo después del sí</span>
-              </div>
-              <span class="caption-exif">35mm · f/1.4 · Blanco y negro</span>
-            </figcaption>
-          </figure>
-
-          <div class="span-5 column-stack offset-down">
-            <aside class="curator-note reveal">
-              <span class="mono-tag">ENFOQUE EN BODAS</span>
-              <p>
-                Preparativos, ceremonia, civil y fiesta cubiertos con discreción total:
-                estoy cerca cuando importa, invisible cuando la escena pertenece solo a ustedes.
-              </p>
-            </aside>
-
-            <figure
-              class="photo-card mobile-pair reveal"
-              data-lightbox
-              data-title="Camino a la ceremonia"
-              data-category="01 — Casamientos"
-              data-location="Villa Urquiza, Entre Ríos · 2025"
-              data-exif="Sony A7 IV · 50mm f/1.4 · 1/1000s · ISO 100"
-            >
-              <div class="photo-frame ratio-4-5">
-                <img src="assets/images/casamiento-2.jpg" alt="Retrato documental de pareja de novios en composición monocromática atemporal" loading="lazy" />
-                <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-              </div>
-              <figcaption class="photo-caption">
-                <div class="caption-main">
-                  <span class="caption-num">I.02</span>
-                  <span class="caption-title">Camino a la ceremonia</span>
-                </div>
-                <span class="caption-exif">50mm · f/1.4 · Documental</span>
-              </figcaption>
-            </figure>
-          </div>
-
-          <figure
-            class="photo-card span-12 wide-inset mobile-full mobile-order-first reveal"
-            data-lightbox
-            data-title="Viento al atardecer"
-            data-category="01 — Casamientos"
-            data-location="Costanera de Paraná · 2026"
-            data-exif="Sony A7 IV · 35mm f/1.4 · 1/1250s · ISO 160"
-          >
-            <div class="photo-frame ratio-3-2">
-              <img src="assets/images/casamiento-3.jpg" alt="Fotografía panorámica editorial de novios caminando en exterior al atardecer" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
+            <div class="folder-top">
+              <span class="folder-num">01</span>
+              <span class="folder-count">3 fotos</span>
             </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">I.03</span>
-                <span class="caption-title">Viento al atardecer</span>
-              </div>
-              <span class="caption-exif">35mm · Luz natural · Exterior</span>
-            </figcaption>
-          </figure>
+            <div class="folder-bottom">
+              <h3 class="folder-title">Casamientos</h3>
+              <p class="folder-desc">Documental de bodas · Civil, preparativos y fiesta</p>
+              <span class="folder-cta">Abrir carpeta →</span>
+            </div>
+          </a>
+
+          <!-- Folder 02: Fiestas de 15 -->
+          <a href="#album/quince" class="folder-card reveal" data-open-album="quince" data-preview-theme="quince">
+            <div class="folder-media">
+              <img src="assets/images/quince-2.jpg" alt="Portada de carpeta Fiestas de 15 — quinceañera frente al espejo" loading="eager" />
+              <div class="folder-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="folder-top">
+              <span class="folder-num">02</span>
+              <span class="folder-count">3 fotos</span>
+            </div>
+            <div class="folder-bottom">
+              <h3 class="folder-title">Fiestas de 15</h3>
+              <p class="folder-desc">Book previo, preparativos y noche de festejo</p>
+              <span class="folder-cta">Abrir carpeta →</span>
+            </div>
+          </a>
+
+          <!-- Folder 03: Books & Retratos -->
+          <a href="#album/books" class="folder-card reveal" data-open-album="books" data-preview-theme="books">
+            <div class="folder-media">
+              <img src="assets/images/retrato-1.jpg" alt="Portada de carpeta Books y Retratos — retrato editorial en luz natural" loading="eager" />
+              <div class="folder-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="folder-top">
+              <span class="folder-num">03</span>
+              <span class="folder-count">3 fotos</span>
+            </div>
+            <div class="folder-bottom">
+              <h3 class="folder-title">Books &amp; Retratos</h3>
+              <p class="folder-desc">Sesiones personales, artísticas, estudio y prensa</p>
+              <span class="folder-cta">Abrir carpeta →</span>
+            </div>
+          </a>
+
+          <!-- Folder 04: Conciertos -->
+          <a href="#album/conciertos" class="folder-card reveal" data-open-album="conciertos" data-preview-theme="conciertos">
+            <div class="folder-media">
+              <img src="assets/images/concierto-3.jpg" alt="Portada de carpeta Conciertos — luces de escenario sobre el público" loading="eager" />
+              <div class="folder-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="folder-top">
+              <span class="folder-num">04</span>
+              <span class="folder-count">3 fotos</span>
+            </div>
+            <div class="folder-bottom">
+              <h3 class="folder-title">Conciertos</h3>
+              <p class="folder-desc">Música en vivo, festivales, backstage y giras</p>
+              <span class="folder-cta">Abrir carpeta →</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- =====================================================
-         02. QUINCE / FIESTAS DE 15 (Smoked Pearl Rose)
-         ===================================================== -->
-    <section id="quince" class="section chapter-section" data-theme="quince" data-index="02" data-label="Fiestas de 15">
+    <!-- 02. SOBRE MÍ (Compact Editorial Bio) -->
+    <section id="sobre-mi" class="section bio-section" data-theme="books">
       <div class="container">
-        <header class="chapter-header reveal">
-          <div class="chapter-meta-row">
-            <span class="mono-tag">CAPÍTULO 02 / 04</span>
-            <span class="mono-tag">BOOK DE 15 · PREPARATIVOS &amp; FIESTA</span>
-          </div>
-          <div class="chapter-title-grid">
-            <h2 class="chapter-title">Fiestas de <em>15</em></h2>
-            <p class="chapter-statement">
-              Una mirada fresca y cuidada para los cumpleaños de 15: desde el book previo
-              y los preparativos frente al espejo, hasta la alegría espontánea con amigas
-              y familia durante toda la noche.
-            </p>
-          </div>
-        </header>
-
-        <div class="gallery-grid">
-          <figure
-            class="photo-card span-12 mobile-full reveal"
-            data-lightbox
-            data-title="Antes de entrar al salón"
-            data-category="02 — Fiestas de 15"
-            data-location="Preparativos · 2025"
-            data-exif="Sony A7 IV · 35mm f/1.4 · 1/250s · ISO 400"
-          >
-            <div class="photo-frame ratio-16-10">
-              <img src="assets/images/quince-2.jpg" alt="Quinceañera con vestido lila mirándose al espejo durante los preparativos previos a su fiesta de 15" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">II.01</span>
-                <span class="caption-title">Antes de entrar al salón</span>
-              </div>
-              <span class="caption-exif">35mm · f/1.4 · Preparativos</span>
-            </figcaption>
-          </figure>
-
-          <figure
-            class="photo-card span-6 mobile-pair reveal"
-            data-lightbox
-            data-title="Book de 15 en estudio"
-            data-category="02 — Fiestas de 15"
-            data-location="Estudio Paraná · 2025"
-            data-exif="Sony A7 IV · 85mm f/1.8 · 1/200s · ISO 100"
-          >
-            <div class="photo-frame ratio-4-5">
-              <img src="assets/images/quince-1.jpg" alt="Retrato de quinceañera con vestido de fiesta y tiara en sesión de book de 15" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">II.02</span>
-                <span class="caption-title">Book de 15 en estudio</span>
-              </div>
-              <span class="caption-exif">85mm · f/1.8 · Book XV</span>
-            </figcaption>
-          </figure>
-
-          <figure
-            class="photo-card span-6 mobile-pair reveal"
-            data-lightbox
-            data-title="Risas con amigas"
-            data-category="02 — Fiestas de 15"
-            data-location="Recepción · 2026"
-            data-exif="Sony A7 IV · 50mm f/1.8 · 1/500s · ISO 200"
-          >
-            <div class="photo-frame ratio-4-5">
-              <img src="assets/images/quince-3.jpg" alt="Quinceañera riendo junto a sus amigas en la previa de su cumpleaños de 15" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">II.03</span>
-                <span class="caption-title">Risas con amigas</span>
-              </div>
-              <span class="caption-exif">50mm · f/1.8 · Recepción</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         03. BOOKS & RETRATOS (Warm Studio Stone)
-         ===================================================== -->
-    <section id="books" class="section chapter-section" data-theme="books" data-index="03" data-label="Books &amp; Retratos">
-      <div class="container">
-        <header class="chapter-header reveal">
-          <div class="chapter-meta-row">
-            <span class="mono-tag">CAPÍTULO 03 / 04</span>
-            <span class="mono-tag">RETRATO PERSONAL · ACTORES · MARCAS</span>
-          </div>
-          <div class="chapter-title-grid">
-            <h2 class="chapter-title">Books <em>&amp; Retratos</em></h2>
-            <p class="chapter-statement">
-              Sesiones en estudio o locación pensadas para artistas, músicos, modelos y
-              proyectos personales. Luz cuidada, dirección de clima y retratos con carácter.
-            </p>
-          </div>
-        </header>
-
-        <div class="gallery-grid">
-          <figure
-            class="photo-card span-5 mobile-pair reveal"
-            data-lightbox
-            data-title="Clara junto al ventanal"
-            data-category="03 — Books & Retratos"
-            data-location="Centro Histórico, Paraná · 2025"
-            data-exif="Leica M11 · Summilux 50mm f/1.4 · 1/250s · ISO 200"
-          >
-            <div class="photo-frame ratio-4-5">
-              <img src="assets/images/retrato-1.jpg" alt="Retrato editorial en luz natural de mujer con camisa de lino junto a un ventanal" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">III.01</span>
-                <span class="caption-title">Clara junto al ventanal</span>
-              </div>
-              <span class="caption-exif">50mm · f/1.4 · Luz natural</span>
-            </figcaption>
-          </figure>
-
-          <figure
-            class="photo-card span-7 align-center mobile-full mobile-order-first reveal"
-            data-lightbox
-            data-title="Entreacto en madera"
-            data-category="03 — Books & Retratos"
-            data-location="Parque Urquiza, Paraná · 2026"
-            data-exif="Leica M11 · 35mm f/2 · 1/500s · ISO 160"
-          >
-            <div class="photo-frame ratio-3-2">
-              <img src="assets/images/retrato-3.jpg" alt="Retrato ambiental de bailarina descansando en un estudio minimalista de madera bañada por sol de tarde" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">III.02</span>
-                <span class="caption-title">Entreacto en madera</span>
-              </div>
-              <span class="caption-exif">35mm · f/2.0 · Book artístico</span>
-            </figcaption>
-          </figure>
-
-          <figure
-            class="photo-card span-7 offset-col-2 wide-inset mobile-pair reveal"
-            data-lightbox
-            data-title="Retrato de oficio"
-            data-category="03 — Books & Retratos"
-            data-location="Paraná, Entre Ríos · 2024"
-            data-exif="Hasselblad 500C/M · Planar 80mm f/2.8 · Kodak Portra 400"
-          >
-            <div class="photo-frame ratio-4-5">
-              <img src="assets/images/retrato-2.jpg" alt="Retrato cercano de un escultor con sus manos marcadas por el oficio en luz lateral" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">III.03</span>
-                <span class="caption-title">Retrato de oficio</span>
-              </div>
-              <span class="caption-exif">80mm · Portra 400 · Estudio</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         04. CONCIERTOS (Stage Black / Deep Indigo & Copper)
-         ===================================================== -->
-    <section id="conciertos" class="section chapter-section" data-theme="conciertos" data-index="04" data-label="Conciertos">
-      <div class="container">
-        <header class="chapter-header reveal">
-          <div class="chapter-meta-row">
-            <span class="mono-tag">CAPÍTULO 04 / 04</span>
-            <span class="mono-tag">MÚSICA EN VIVO · BACKSTAGE &amp; GIRAS</span>
-          </div>
-          <div class="chapter-title-grid">
-            <h2 class="chapter-title">Conciertos <em>&amp; Escenario</em></h2>
-            <p class="chapter-statement">
-              Contraluz, humo, distorsión y el pulso exacto del vivo. Cobertura de
-              recitales, festivales, prensa musical y registro íntimo de camarín.
-            </p>
-          </div>
-        </header>
-
-        <div class="gallery-grid">
-          <figure
-            class="photo-card span-12 mobile-full reveal"
-            data-lightbox
-            data-title="Luces sobre la multitud"
-            data-category="04 — Conciertos"
-            data-location="Anfiteatro Héctor Santángelo, Paraná · 2025"
-            data-exif="Sony A7 IV · 24-70mm f/2.8 GM · 1/320s · ISO 3200"
-          >
-            <div class="photo-frame ratio-16-9">
-              <img src="assets/images/concierto-3.jpg" alt="Escenario de concierto en vivo con haz de luces dramáticas sobre el público en oscuridad" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">IV.01</span>
-                <span class="caption-title">Luces sobre la multitud</span>
-              </div>
-              <span class="caption-exif">24mm · f/2.8 · ISO 3200</span>
-            </figcaption>
-          </figure>
-
-          <figure
-            class="photo-card span-5 mobile-pair reveal"
-            data-lightbox
-            data-title="Solo en contraluz"
-            data-category="04 — Conciertos"
-            data-location="La Vieja Usina, Paraná · 2025"
-            data-exif="Sony A7 IV · 85mm f/1.8 · 1/500s · ISO 4000"
-          >
-            <div class="photo-frame ratio-4-5">
-              <img src="assets/images/concierto-1.jpg" alt="Músico en vivo sobre el escenario iluminado por reflectores dramáticos y atmósfera de humo" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">IV.02</span>
-                <span class="caption-title">Solo en contraluz</span>
-              </div>
-              <span class="caption-exif">85mm · f/1.8 · ISO 4000</span>
-            </figcaption>
-          </figure>
-
-          <figure
-            class="photo-card span-7 align-end mobile-pair reveal"
-            data-lightbox
-            data-title="Último acorde"
-            data-category="04 — Conciertos"
-            data-location="Teatro 3 de Febrero, Paraná · 2026"
-            data-exif="Sony A7 IV · 35mm f/1.4 · 1/250s · ISO 2500"
-          >
-            <div class="photo-frame ratio-3-2">
-              <img src="assets/images/concierto-2.jpg" alt="Artista en escena con iluminación cálida y silueta frente al público en concierto nocturno" loading="lazy" />
-              <span class="frame-inspect" aria-hidden="true">Ver lámina</span>
-            </div>
-            <figcaption class="photo-caption">
-              <div class="caption-main">
-                <span class="caption-num">IV.03</span>
-                <span class="caption-title">Último acorde</span>
-              </div>
-              <span class="caption-exif">35mm · f/1.4 · En vivo</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         05. ESTUDIO & RESERVAS (Archival Bone)
-         ===================================================== -->
-    <section id="estudio" class="section studio-section" data-theme="estudio" data-index="05" data-label="Contacto">
-      <div class="container">
-        <div class="studio-grid">
-          <div class="studio-bio reveal">
-            <span class="mono-tag">CAPÍTULO 05 · ESTUDIO &amp; RESERVAS</span>
-            <h2 class="studio-title">
+        <div class="bio-grid">
+          <div class="bio-copy reveal">
+            <span class="mono-tag">SOBRE MÍ · PARANÁ, ENTRE RÍOS</span>
+            <h2 class="bio-title">
               Cada historia merece su propia <em>luz y tiempo.</em>
             </h2>
-            <p class="studio-text">
-              Soy Renzo, fotógrafo radicado en Paraná, Entre Ríos. Trabajo con un enfoque
-              documental y editorial en casamientos, fiestas de quince, books personales
-              y shows en vivo, buscando siempre imágenes genuinas que resistan el paso de las modas.
+            <p class="bio-text">
+              Soy Renzo, fotógrafo radicado en Paraná. Trabajo con un enfoque documental y editorial,
+              buscando imágenes genuinas y sin poses forzadas que resistan el paso de las modas.
             </p>
-            <p class="studio-text">
-              Cada cobertura incluye entrega en galería privada online en alta resolución,
+            <p class="bio-text">
+              Todas las coberturas incluyen entrega en galería privada online en alta resolución,
               curaduría de color personalizada y opción de fotolibros impresos en papel de archivo.
             </p>
-
-            <div class="cv-block">
-              <h3 class="mono-tag">SERVICIOS PRINCIPALES</h3>
-              <ul class="cv-list">
-                <li>
-                  <span class="cv-year">01</span>
-                  <span class="cv-detail"><em>Casamientos</em> — Cobertura completa, civil, pre-boda y fotolibro</span>
-                </li>
-                <li>
-                  <span class="cv-year">02</span>
-                  <span class="cv-detail"><em>Quince (XV)</em> — Book editorial en exterior o estudio + noche de fiesta</span>
-                </li>
-                <li>
-                  <span class="cv-year">03</span>
-                  <span class="cv-detail"><em>Books &amp; Retratos</em> — Sesiones individuales, artísticas y prensa</span>
-                </li>
-                <li>
-                  <span class="cv-year">04</span>
-                  <span class="cv-detail"><em>Conciertos</em> — Recitales, festivales, backstage y tapas de disco</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="direct-contact">
-              <div>
-                <span class="mono-tag">CORREO DIRECTO</span>
-                <a href="mailto:hola@renzofotografia.com" class="contact-link">hola@renzofotografia.com</a>
-              </div>
-              <div>
-                <span class="mono-tag">REDES</span>
-                <div class="social-links">
-                  <a href="#estudio" class="contact-link">Instagram</a>
-                  <a href="#estudio" class="contact-link">WhatsApp</a>
-                </div>
-              </div>
-            </div>
           </div>
 
+          <div class="bio-services reveal">
+            <h3 class="mono-tag">QUÉ CUBRO</h3>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-year">01</span>
+                <span class="cv-detail"><em>Casamientos</em> — Cobertura completa, civil, pre-boda y fotolibro</span>
+              </li>
+              <li>
+                <span class="cv-year">02</span>
+                <span class="cv-detail"><em>Fiestas de 15</em> — Book editorial en exterior o estudio + noche de fiesta</span>
+              </li>
+              <li>
+                <span class="cv-year">03</span>
+                <span class="cv-detail"><em>Books &amp; Retratos</em> — Sesiones individuales, artísticas y prensa</span>
+              </li>
+              <li>
+                <span class="cv-year">04</span>
+                <span class="cv-detail"><em>Conciertos</em> — Recitales, festivales, backstage y tapas de disco</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. CONTACTO PROTAGONISTA ("¿Trabajamos juntos?") -->
+    <section id="contacto" class="section contact-section" data-theme="estudio">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <span class="mono-tag">AGENDA ABIERTA 2026 / 2027</span>
+          <h2 class="contact-hero-title">¿Trabajamos <em>juntos?</em></h2>
+          <p class="contact-hero-lead">
+            Contame qué evento o sesión estás planeando y coordinamos una propuesta a medida.
+          </p>
+
+          <div class="contact-direct-actions">
+            <a href="#contactForm" class="btn-social btn-whatsapp" id="whatsappBtn">
+              <span>Escribir por WhatsApp</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 13L13 3M13 3H6.5M13 3V9.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contacto" class="btn-social" id="instagramBtn">
+              <span>Instagram @renzofotografia</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 13L13 3M13 3H6.5M13 3V9.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="mailto:hola@renzofotografia.com" class="btn-social">
+              <span>hola@renzofotografia.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-body-grid">
           <div class="studio-form-wrap reveal">
             <form class="editorial-form" id="contactForm" novalidate>
               <div class="form-head">
                 <span class="mono-tag">CONSULTAR DISPONIBILIDAD</span>
-                <p>Contame qué evento o sesión estás planeando y la fecha tentativa para enviarte propuesta.</p>
+                <p>Completá tus datos y te respondo a la brevedad con disponibilidad y valores.</p>
               </div>
 
-              <div class="field">
-                <label for="name">Nombre</label>
-                <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+              <div class="field-row">
+                <div class="field">
+                  <label for="name">Nombre</label>
+                  <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+                </div>
+
+                <div class="field">
+                  <label for="email">WhatsApp o Correo</label>
+                  <input type="text" id="email" name="email" placeholder="+54 9 343... / nombre@mail.com" required />
+                </div>
               </div>
 
-              <div class="field">
-                <label for="email">Correo electrónico o WhatsApp</label>
-                <input type="text" id="email" name="email" placeholder="nombre@mail.com / +54 9 343..." required />
-              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="category">Tipo de cobertura o sesión</label>
+                  <select id="category" name="category">
+                    <option value="casamientos">Casamiento / Civil</option>
+                    <option value="quince">Fiesta de XV / Book Pre-XV</option>
+                    <option value="books">Book / Retrato personal o artístico</option>
+                    <option value="conciertos">Concierto / Banda / Cobertura en vivo</option>
+                    <option value="otro">Otro proyecto</option>
+                  </select>
+                </div>
 
-              <div class="field">
-                <label for="category">Tipo de cobertura o sesión</label>
-                <select id="category" name="category">
-                  <option value="casamiento">Casamiento / Civil</option>
-                  <option value="quince">Fiesta de XV / Book Pre-XV</option>
-                  <option value="book">Book / Retrato personal o artístico</option>
-                  <option value="concierto">Concierto / Banda / Cobertura en vivo</option>
-                  <option value="otro">Otro proyecto</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="eventDate">Fecha tentativa y lugar (opcional)</label>
-                <input type="text" id="eventDate" name="eventDate" placeholder="Ej. Noviembre 2026 — Paraná / Santa Fe" />
+                <div class="field">
+                  <label for="eventDate">Fecha tentativa y lugar</label>
+                  <input type="text" id="eventDate" name="eventDate" placeholder="Ej. Noviembre 2026 — Paraná" />
+                </div>
               </div>
 
               <div class="field">
@@ -600,7 +308,7 @@
               </div>
 
               <button type="submit" class="btn-submit">
-                <span>Consultar fecha</span>
+                <span>Enviar consulta</span>
                 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <path d="M2.5 8H13.5M13.5 8L9 3.5M13.5 8L9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
@@ -612,7 +320,7 @@
         </div>
 
         <!-- Editorial FAQ Block -->
-        <div class="faq-block reveal" aria-labelledby="faqHeading">
+        <div class="faq-block reveal" id="preguntas" aria-labelledby="faqHeading">
           <div class="faq-intro">
             <span class="mono-tag">PREGUNTAS FRECUENTES</span>
             <h3 class="faq-title" id="faqHeading">
@@ -676,12 +384,67 @@
 
       <footer class="site-footer">
         <div class="container footer-inner">
-          <span>© 2026 RENZO FOTOGRAFÍA — TODOS LOS DERECHOS RESERVADOS</span>
-          <a href="#inicio" class="back-top">Volver arriba ↑</a>
+          <span>© 2026 RENZO FOTOGRAFÍA — PARANÁ, ENTRE RÍOS</span>
+          <div class="footer-links">
+            <a href="#contacto">Instagram</a>
+            <a href="#contacto">WhatsApp</a>
+            <a href="#inicio" class="back-top">Volver arriba ↑</a>
+          </div>
         </div>
       </footer>
     </section>
   </main>
+
+  <!-- =====================================================
+       ALBUM VIEW (Opens when clicking any Folder -> 3-Col Grid)
+       ===================================================== -->
+  <section id="albumView" class="album-view" aria-hidden="true" hidden>
+    <div class="container">
+      <div class="album-topbar">
+        <button type="button" class="album-back" id="albumBackBtn">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M13 8H3M3 8L7.5 3.5M3 8L7.5 12.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Todas las carpetas</span>
+        </button>
+
+        <nav class="album-switcher" id="albumSwitcher" aria-label="Cambiar de carpeta">
+          <a href="#album/casamientos" class="switcher-pill" data-album-link="casamientos">Casamientos</a>
+          <a href="#album/quince" class="switcher-pill" data-album-link="quince">Fiestas de 15</a>
+          <a href="#album/books" class="switcher-pill" data-album-link="books">Books &amp; Retratos</a>
+          <a href="#album/conciertos" class="switcher-pill" data-album-link="conciertos">Conciertos</a>
+        </nav>
+      </div>
+
+      <header class="album-header">
+        <div class="album-header-left">
+          <span class="mono-tag" id="albumMetaTag">CARPETA 01 / 04</span>
+          <h1 class="album-title" id="albumTitle">Casamientos</h1>
+        </div>
+        <p class="album-description" id="albumDescription"></p>
+      </header>
+
+      <!-- 3-Column Book Grid -->
+      <div class="album-grid" id="albumGrid"></div>
+
+      <!-- Album Closing CTA -->
+      <div class="album-footer-cta">
+        <div>
+          <span class="mono-tag">¿TE GUSTA ESTA SERIE?</span>
+          <h2 class="album-cta-title">¿Trabajamos <em>juntos?</em></h2>
+        </div>
+        <div class="album-cta-actions">
+          <button type="button" class="btn-submit" id="albumContactBtn">
+            <span>Consultar disponibilidad</span>
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2.5 8H13.5M13.5 8L9 3.5M13.5 8L9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button type="button" class="btn-outline" id="albumNextBtn">Siguiente carpeta →</button>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- =====================================================
        DARKROOM LIGHTBOX VIEWER
@@ -692,7 +455,7 @@
     <div class="lightbox-topbar">
       <div class="lightbox-meta-top">
         <span class="mono-tag" id="lbCategory">01 — CASAMIENTOS</span>
-        <span class="mono-tag" id="lbCounter">01 / 12</span>
+        <span class="mono-tag" id="lbCounter">01 / 03</span>
       </div>
       <button class="lb-close" id="lbClose" type="button" aria-label="Cerrar visor (Esc)">
         <span>Cerrar</span>
@@ -729,6 +492,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=2" defer></script>
+  <script src="app.js?v=4" defer></script>
 </body>
 </html>
