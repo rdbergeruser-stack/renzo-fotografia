@@ -370,7 +370,7 @@
     albumView.hidden = false;
     albumView.setAttribute('aria-hidden', 'false');
 
-    albumMetaTag.textContent = `CARPETA ${album.index} / 0${ALBUM_ORDER.length} · ${album.photos.length} FOTOS`;
+    albumMetaTag.textContent = `ÁLBUM ${album.index} / 0${ALBUM_ORDER.length} · ${album.photos.length} FOTOS`;
     albumTitle.innerHTML = album.titleHtml;
     albumDescription.textContent = album.description;
 
@@ -441,7 +441,7 @@
         target.scrollIntoView({ behavior: wasInAlbum ? 'instant' : 'smooth' });
       }
     } else if (wasInAlbum) {
-      const foldersEl = document.getElementById('carpetas');
+      const foldersEl = document.getElementById('albumes');
       if (foldersEl) foldersEl.scrollIntoView({ behavior: 'instant' });
     }
 
@@ -460,7 +460,7 @@
 
     const targetId = hash.startsWith('#') ? hash.slice(1) : '';
     if (activeAlbumKey) {
-      showHomeView(targetId || 'carpetas');
+      showHomeView(targetId || 'albumes');
     }
   }
 
@@ -468,7 +468,7 @@
 
   if (albumBackBtn) {
     albumBackBtn.addEventListener('click', () => {
-      window.location.hash = '#carpetas';
+      window.location.hash = '#albumes';
     });
   }
 
